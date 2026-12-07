@@ -17,5 +17,16 @@
     "to": "https://gitee.com/kwyjibo/turbo-get-releases/releases/download/"
   },
   "components_url": "https://kwyjibocc.github.io/TurboGet-releases/updates/components.json",
-  "legacy_manifest": null
+  "legacy_manifest": null,
+  "cdn_assets": {
+    "1.3.3": [
+      "TurboGet-1.3.3.macOS-ARM64.dmg",
+      "TurboGet-1.3.3.macOS13-Intel-Offline.dmg",
+      "TurboGet_1.3.3_x64-setup.exe",
+      "TurboGet-1.3.3.zip",
+      "TurboGet68-60.delta",
+      "TurboGet68-61.delta",
+      "TurboGet68-62.delta"
+    ]
+  }
 }
