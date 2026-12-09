@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "sequence": 76,
-  "generated_at": "2026-12-07T09:58:48Z",
+  "sequence": 78,
+  "generated_at": "2026-12-09T12:53:24Z",
   "components": [
     {
       "name": "yt-dlp",
       "version": "2026.12.06",
       "platform": "macos-universal",
-      "sha256": "ede27ad036864753a043055e5724e3d912cc55f93b31669212cee4ac26d28a6d",
-      "size": 42825049,
+      "sha256": "aeed271e86e7695a7ad2c248190368a9707ce37a4f789b48ebc2f1dd284b1aa8",
+      "size": 42825065,
       "archive": "zip",
       "entry": "yt-dlp_macos",
       "upstream": "2026.12.06|https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_macos.zip",
-      "url": "https://github.com/kwyjibocc/TurboGet-releases/releases/download/components-r76/yt-dlp-2026.12.06-macos-universal.zip",
+      "url": "https://github.com/kwyjibocc/TurboGet-releases/releases/download/components-r78/yt-dlp-2026.12.06-macos-universal.zip",
       "mirrors": [
-        "https://gitee.com/kwyjibo/turbo-get-releases/releases/download/components-r76/yt-dlp-2026.12.06-macos-universal.zip"
+        "https://gitee.com/kwyjibo/turbo-get-releases/releases/download/components-r78/yt-dlp-2026.12.06-macos-universal.zip"
       ]
     },
     {
@@ -26,108 +26,108 @@
       "archive": "raw",
       "entry": "yt-dlp.exe",
       "upstream": "2026.12.06|https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp.exe",
-      "url": "https://github.com/kwyjibocc/TurboGet-releases/releases/download/components-r76/yt-dlp-2026.12.06-windows-x86_64.exe",
+      "url": "https://github.com/kwyjibocc/TurboGet-releases/releases/download/components-r78/yt-dlp-2026.12.06-windows-x86_64.exe",
       "mirrors": [
-        "https://gitee.com/kwyjibo/turbo-get-releases/releases/download/components-r76/yt-dlp-2026.12.06-windows-x86_64.exe"
+        "https://gitee.com/kwyjibo/turbo-get-releases/releases/download/components-r78/yt-dlp-2026.12.06-windows-x86_64.exe"
       ]
     },
     {
       "name": "deno",
-      "version": "2.9.8",
+      "version": "2.9.9",
       "platform": "macos-arm64",
-      "sha256": "776213c0bd10e76b30e82b67ab72452df1873755e6eb5494c65980eb4c2f008b",
-      "size": 38314375,
+      "sha256": "660875463337b16c95f1f2686e9a1adbc83483fd44b0950abbe7abc6c6ee63af",
+      "size": 39254213,
       "archive": "zip",
       "entry": "deno",
-      "upstream": "2.9.8|https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-apple-darwin.zip",
-      "url": "https://github.com/kwyjibocc/TurboGet-releases/releases/download/components-r76/deno-2.9.8-macos-arm64.zip",
+      "upstream": "2.9.9|https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-apple-darwin.zip",
+      "url": "https://github.com/kwyjibocc/TurboGet-releases/releases/download/components-r78/deno-2.9.9-macos-arm64.zip",
       "mirrors": [
-        "https://gitee.com/kwyjibo/turbo-get-releases/releases/download/components-r76/deno-2.9.8-macos-arm64.zip"
+        "https://gitee.com/kwyjibo/turbo-get-releases/releases/download/components-r78/deno-2.9.9-macos-arm64.zip"
       ]
     },
     {
       "name": "deno",
-      "version": "2.9.8",
+      "version": "2.9.9",
       "platform": "macos-x86_64",
-      "sha256": "1f165091df324af61b9237e0e2f296b13b5be68d24997ae4d67f0c5bfed65ab5",
-      "size": 42802199,
+      "sha256": "eaa2cd0c68140a3f48200d6d0449349f30e6ef969369e8331b5d01cd232b588b",
+      "size": 44261507,
       "archive": "zip",
       "entry": "deno",
-      "upstream": "2.9.8|https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-apple-darwin.zip",
-      "url": "https://github.com/kwyjibocc/TurboGet-releases/releases/download/components-r76/deno-2.9.8-macos-x86_64.zip",
+      "upstream": "2.9.9|https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-apple-darwin.zip",
+      "url": "https://github.com/kwyjibocc/TurboGet-releases/releases/download/components-r78/deno-2.9.9-macos-x86_64.zip",
       "mirrors": [
-        "https://gitee.com/kwyjibo/turbo-get-releases/releases/download/components-r76/deno-2.9.8-macos-x86_64.zip"
+        "https://gitee.com/kwyjibo/turbo-get-releases/releases/download/components-r78/deno-2.9.9-macos-x86_64.zip"
       ]
     },
     {
       "name": "deno",
-      "version": "2.9.8",
+      "version": "2.9.9",
       "platform": "windows-x86_64",
-      "sha256": "9611dc7ac92e0e3e432f08116c72eba38720109192f3b5eaad3da007b463f6a0",
-      "size": 41819916,
+      "sha256": "c51d265621fb0328b7c36d17701bea266279aa5cc72d3c675c3c19717c785c42",
+      "size": 43240073,
       "archive": "zip",
       "entry": "deno.exe",
       "min_app_version": "0.9.0",
-      "upstream": "2.9.8|https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-pc-windows-msvc.zip",
-      "url": "https://github.com/kwyjibocc/TurboGet-releases/releases/download/components-r76/deno-2.9.8-windows-x86_64.zip",
+      "upstream": "2.9.9|https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.zip",
+      "url": "https://github.com/kwyjibocc/TurboGet-releases/releases/download/components-r78/deno-2.9.9-windows-x86_64.zip",
       "mirrors": [
-        "https://gitee.com/kwyjibo/turbo-get-releases/releases/download/components-r76/deno-2.9.8-windows-x86_64.zip"
+        "https://gitee.com/kwyjibo/turbo-get-releases/releases/download/components-r78/deno-2.9.9-windows-x86_64.zip"
       ]
     },
     {
       "name": "ffmpeg",
       "version": "9.1",
       "platform": "macos-arm64",
-      "sha256": "8d824a1ef29c9bfcd84c352f04fc0578dcb49c5221b1fb70441954f425f00391",
-      "size": 28278308,
+      "sha256": "3e4a5776ccda5d967061b5f4089cab8a9ba04a7961b21d625b2334c1b8a539b4",
+      "size": 28278307,
       "archive": "zip",
       "entry": "ffmpeg",
       "upstream": "https://ffmpeg.martin-riedl.de/download/macos/arm64/1795207104_9.1/ffmpeg.zip|\"6b00afc2-1b4c0ee\"|Fri, 20 Nov 2026 20:38:26 GMT|28623086",
-      "url": "https://github.com/kwyjibocc/TurboGet-releases/releases/download/components-r76/ffmpeg-9.1-macos-arm64.zip",
+      "url": "https://github.com/kwyjibocc/TurboGet-releases/releases/download/components-r78/ffmpeg-9.1-macos-arm64.zip",
       "mirrors": [
-        "https://gitee.com/kwyjibo/turbo-get-releases/releases/download/components-r76/ffmpeg-9.1-macos-arm64.zip"
+        "https://gitee.com/kwyjibo/turbo-get-releases/releases/download/components-r78/ffmpeg-9.1-macos-arm64.zip"
       ]
     },
     {
       "name": "ffmpeg",
       "version": "9.1",
       "platform": "macos-x86_64",
-      "sha256": "de7c4ff544c3f72e699b1c6edeaea6bdd3fbfd5a1d776f02b0a1cace31d16aef",
-      "size": 34180621,
+      "sha256": "c220eb2b8b2d8c67bd539a88d4bd1c724bf0abaaa122e1ca3a03c0d7a4bcc9e9",
+      "size": 34180622,
       "archive": "zip",
       "entry": "ffmpeg",
       "upstream": "https://ffmpeg.martin-riedl.de/download/macos/amd64/1795212433_9.1/ffmpeg.zip|\"6b00c492-207c79f\"|Fri, 20 Nov 2026 22:07:14 GMT|34064287",
-      "url": "https://github.com/kwyjibocc/TurboGet-releases/releases/download/components-r76/ffmpeg-9.1-macos-x86_64.zip",
+      "url": "https://github.com/kwyjibocc/TurboGet-releases/releases/download/components-r78/ffmpeg-9.1-macos-x86_64.zip",
       "mirrors": [
-        "https://gitee.com/kwyjibo/turbo-get-releases/releases/download/components-r76/ffmpeg-9.1-macos-x86_64.zip"
+        "https://gitee.com/kwyjibo/turbo-get-releases/releases/download/components-r78/ffmpeg-9.1-macos-x86_64.zip"
       ]
     },
     {
       "name": "ffprobe",
       "version": "9.1",
       "platform": "macos-arm64",
-      "sha256": "d07bb55d73dbdf6503a9a42273d3d8f8059bb29d47764a1d0fa79b6328fca006",
-      "size": 28192171,
+      "sha256": "0a1d4b0520bab5c1bbdb51bd8d95131b78c87d029b087a0898779baa25b3e93f",
+      "size": 28192166,
       "archive": "zip",
       "entry": "ffprobe",
       "upstream": "https://ffmpeg.martin-riedl.de/download/macos/arm64/1795207104_9.1/ffprobe.zip|\"6b00afc3-1b3816f\"|Fri, 20 Nov 2026 20:38:27 GMT|28541295",
-      "url": "https://github.com/kwyjibocc/TurboGet-releases/releases/download/components-r76/ffprobe-9.1-macos-arm64.zip",
+      "url": "https://github.com/kwyjibocc/TurboGet-releases/releases/download/components-r78/ffprobe-9.1-macos-arm64.zip",
       "mirrors": [
-        "https://gitee.com/kwyjibo/turbo-get-releases/releases/download/components-r76/ffprobe-9.1-macos-arm64.zip"
+        "https://gitee.com/kwyjibo/turbo-get-releases/releases/download/components-r78/ffprobe-9.1-macos-arm64.zip"
       ]
     },
     {
       "name": "ffprobe",
       "version": "9.1",
       "platform": "macos-x86_64",
-      "sha256": "aef4922204817dd32360d1028487129c1b44354236562d59d4b79ee6b990ffa3",
-      "size": 34071086,
+      "sha256": "6ec198306e0f387a5a50dc99dc29b5ba1152d5f7c888f240ce0c081e0abe3c90",
+      "size": 34071084,
       "archive": "zip",
       "entry": "ffprobe",
       "upstream": "https://ffmpeg.martin-riedl.de/download/macos/amd64/1795212433_9.1/ffprobe.zip|\"6b00c493-2062e28\"|Fri, 20 Nov 2026 22:07:15 GMT|33959464",
-      "url": "https://github.com/kwyjibocc/TurboGet-releases/releases/download/components-r76/ffprobe-9.1-macos-x86_64.zip",
+      "url": "https://github.com/kwyjibocc/TurboGet-releases/releases/download/components-r78/ffprobe-9.1-macos-x86_64.zip",
       "mirrors": [
-        "https://gitee.com/kwyjibo/turbo-get-releases/releases/download/components-r76/ffprobe-9.1-macos-x86_64.zip"
+        "https://gitee.com/kwyjibo/turbo-get-releases/releases/download/components-r78/ffprobe-9.1-macos-x86_64.zip"
       ]
     },
     {
@@ -139,9 +139,9 @@
       "archive": "raw",
       "entry": "ffmpeg.exe",
       "upstream": "9.1|https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip",
-      "url": "https://github.com/kwyjibocc/TurboGet-releases/releases/download/components-r76/ffmpeg-9.1-windows-x86_64.exe",
+      "url": "https://github.com/kwyjibocc/TurboGet-releases/releases/download/components-r78/ffmpeg-9.1-windows-x86_64.exe",
       "mirrors": [
-        "https://gitee.com/kwyjibo/turbo-get-releases/releases/download/components-r76/ffmpeg-9.1-windows-x86_64.exe"
+        "https://gitee.com/kwyjibo/turbo-get-releases/releases/download/components-r78/ffmpeg-9.1-windows-x86_64.exe"
       ]
     },
     {
@@ -153,9 +153,9 @@
       "archive": "raw",
       "entry": "ffprobe.exe",
       "upstream": "9.1|https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip",
-      "url": "https://github.com/kwyjibocc/TurboGet-releases/releases/download/components-r76/ffprobe-9.1-windows-x86_64.exe",
+      "url": "https://github.com/kwyjibocc/TurboGet-releases/releases/download/components-r78/ffprobe-9.1-windows-x86_64.exe",
       "mirrors": [
-        "https://gitee.com/kwyjibo/turbo-get-releases/releases/download/components-r76/ffprobe-9.1-windows-x86_64.exe"
+        "https://gitee.com/kwyjibo/turbo-get-releases/releases/download/components-r78/ffprobe-9.1-windows-x86_64.exe"
       ]
     }
   ]
