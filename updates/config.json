@@ -73,6 +73,15 @@
       "TurboGet75-73.delta",
       "TurboGet75-74.delta",
       "TurboGet_1.3.8_x64-setup.exe"
+    ],
+    "1.3.9": [
+      "TurboGet-1.3.9.macOS-ARM64.dmg",
+      "TurboGet-1.3.9.macOS13-Intel-Offline.dmg",
+      "TurboGet-1.3.9.zip",
+      "TurboGet76-73.delta",
+      "TurboGet76-74.delta",
+      "TurboGet76-75.delta",
+      "TurboGet_1.3.9_x64-setup.exe"
     ]
   }
 }
